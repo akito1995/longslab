@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Long's Lab</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #FFD60A;
+      --text: #F8FAFC;
+      --muted: #CBD5E1;
+      --line: rgba(255, 255, 255, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--navy);
+      line-height: 1.6;
+    }
+
+    main {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 20px;
+    }
+
+    .container {
+      width: min(820px, 100%);
+    }
+
+    .logo {
+      margin: 0 0 12px;
+      color: var(--gold);
+      font-size: clamp(2.4rem, 7vw, 5rem);
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .tagline {
+      margin: 0 0 28px;
+      font-size: clamp(1.25rem, 3vw, 2rem);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .description {
+      max-width: 680px;
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 18px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .links a:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .contact {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .contact a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <h1 class="logo">Long's Lab</h1>
+      <p class="tagline">Where Curiosity Meets Science</p>
+      <p class="description">
+        Long's Lab is an education-focused science channel exploring practical
+        experiments, curious ideas, technology workflows, and clear explanations
+        for people who enjoy learning how the world works.
+      </p>
+      <div class="links" aria-label="Social links">
+        <a href="#" aria-label="TikTok link coming soon">TikTok</a>
+        <a href="#" aria-label="YouTube link coming soon">YouTube</a>
+      </div>
+      <p class="contact">
+        Contact: <a href="mailto:longslab.business@gmail.com">longslab.business@gmail.com</a>
+      </p>
+    </div>
+  </main>
+</body>
+</html>
